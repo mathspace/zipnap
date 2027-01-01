@@ -24,6 +24,6 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/sso v1.25.6 // indirect
 	github.com/aws/aws-sdk-go-v2/service/ssooidc v1.30.4 // indirect
 	github.com/aws/aws-sdk-go-v2/service/sts v1.34.1 // indirect
-	github.com/aws/smithy-go v1.33.0 // indirect
+	github.com/aws/smithy-go v1.33.1 // indirect
 	github.com/google/go-querystring v1.1.0 // indirect
 )
